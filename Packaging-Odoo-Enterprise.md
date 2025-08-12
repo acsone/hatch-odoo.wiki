@@ -1,4 +1,4 @@
-This is a typical `pyproject.toml` to use at the root of `the odoo/enterprise` repo.
+This is a typical `pyproject.toml` to use at the root of the `odoo/enterprise` repo.
 Replace `${ODOO_VERSION}` as appropriate (e.g. `18.0`).
 
 ```toml
