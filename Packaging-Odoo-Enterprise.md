@@ -33,7 +33,7 @@ dynamic = ["dependencies"]
 odoo_version_override = "${ODOO_VERSION}"
 # don't generate dependencies on odoo addons, since all addons on which enterprise depends are in odoo
 external_dependencies_only = true
-dependencies = ["odoo==18.0.*"]
+dependencies = ["odoo==${ODOO_VERSION}.*"]
 # our addons are at the repo root
 addons_dirs = ["."]
 ```
