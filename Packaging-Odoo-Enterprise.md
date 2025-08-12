@@ -4,8 +4,6 @@ Replace `${ODOO_VERSION}` as appropriate (e.g. `18.0`).
 ```toml
 # use the hatchling build backend, with the hatch-odoo plugin
 [build-system]
-# hatchling upper bound as temporary workaround for
-# https://github.com/pypa/hatch/issues/1113#issuecomment-1850233588
 requires = ["hatchling!=1.19", "hatch-odoo"]
 build-backend = "hatchling.build"
 
