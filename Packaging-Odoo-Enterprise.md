@@ -10,7 +10,7 @@ build-backend = "hatchling.build"
 [project]
 name = "odoo-addons-enterprise"
 version = "${ODOO_VERSION}"
-authors = [{name = "Odoo SA", email = "info@odoo.com"}]
+authors = [{name = "Odoo S.A.", email = "info@odoo.com"}]
 readme = "README.md"
 license = "LicenseRef-Proprietary"
 classifiers=[
