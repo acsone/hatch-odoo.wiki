@@ -12,7 +12,7 @@ name = "odoo-addons-enterprise"
 version = "${ODOO_VERSION}"
 authors = [{name = "Odoo SA", email = "info@odoo.com"}]
 readme = "README.md"
-#license = "LicenseRef-Proprietary"
+license = "LicenseRef-Proprietary"
 classifiers=[
     "Development Status :: 5 - Production/Stable",
     "Programming Language :: Python",
